@@ -1,5 +1,7 @@
 # Powerful6700 0.3.8
 
+简体中文 | [English](README.en.md)
+
 > [!WARNING]
 >
 > ### 使用前必读 · 免责声明
